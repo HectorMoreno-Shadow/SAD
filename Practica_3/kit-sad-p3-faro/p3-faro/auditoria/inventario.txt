@@ -2,3 +2,23 @@
 # IP          puerto    servicio  versión
 10.80.1.10    22/tcp    ssh       OpenSSH 10.0p2 Debian 7+deb13u4      (👀 ejemplo resuelto)
 # ✍️ Escribe aquí debajo el resto de puertos abiertos (también los que no salen en un escaneo normal):
+
+# IP          puerto    servicio  versión
+10.80.1.10    22/tcp    ssh       OpenSSH 10.0p2 Debian 7+deb13u4      (👀 ejemplo resuelto)
+              80/tcp    http      nginx 1.26.3
+
+
+# IP          puerto    servicio  versión
+10.80.1.20    22/tcp    ssh     OpenSSH 10.0p2 Debian 7+deb13u4 (protocol 2.0)
+10.80.1.20    6390/tcp  metaedit-ws
+
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-14 16:39 UTC
+Nmap scan report for 10.80.1.20
+Host is up (0.000012s latency).
+Not shown: 65533 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+6390/tcp open  metaedit-ws
+MAC Address: 02:79:BF:85:14:1E (Unknown)
+
+Nmap done: 1 IP address (1 host up) scanned in 1.19 seconds
